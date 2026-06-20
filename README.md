@@ -36,7 +36,7 @@ Foto dari kondisi natural (background ramai, sudut acak, pencahayaan tidak rata)
 
 ## Cara Menjalankan Notebook
 
-1. Buka `Untitled15.ipynb` di Google Colab
+1. Buka `Klasifikasi Citra Produk Fashion Menggunakan (CNN).ipynb` di Google Colab
 2. Siapkan `kaggle.json` (API token dari akun Kaggle)
 3. Jalankan cell secara berurutan dari atas ke bawah
 
